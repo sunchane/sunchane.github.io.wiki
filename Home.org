@@ -1,0 +1,2 @@
+* Welcome to the sunchane.github.io wiki!
+** This is my first Org Mode page.
